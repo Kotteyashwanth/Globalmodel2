@@ -1,0 +1,84 @@
+<mvc:View
+  controllerName="project8.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page title="Supermarket App">
+
+    <!-- FULL PAGE CENTER -->
+    <FlexBox
+      height="100%"
+      width="100%"
+      alignItems="Center"
+      justifyContent="Center"
+      direction="Column">
+
+      <!-- Title -->
+      <Title text="🛒 Smart Supermarket" level="H1"/>
+
+     <VBox width="60%" alignItems="Center" class="sapUiMediumMarginBottom">
+
+            <Text
+                text="Welcome to our Smart Supermarket Application."
+                textAlign="Center"
+                class="descTitle"/>
+
+            <Text
+                text="This app allows customers to explore available products and manage their details."
+                textAlign="Center"
+                class="descText"/>
+
+            <Text
+                text="Store owners can monitor all customers and their orders efficiently."
+                textAlign="Center"
+                class="descText"/>
+
+        </VBox>
+
+      <!-- Login Box -->
+        <VBox
+        width="300px"
+        alignItems="Center"
+        class="sapUiSmallMargin"
+        style="border:1px solid #ccc; padding:20px; border-radius:10px; background:#f9f9f9;">
+
+        <Title text="Login" level="H3"/>
+
+        <!-- Buttons -->
+        <HBox justifyContent="Center" class="sapUiSmallMarginTop">
+            <Button text="Customer Login" press="onCustomerSelect" type="Emphasized"/>
+            <Button text="Owner Login" press="onOwnerSelect" class="sapUiSmallMarginBegin"/>
+        </HBox>
+
+        <!-- CUSTOMER FORM -->
+        <VBox visible="{loginModel>/isCustomer}" class="sapUiSmallMarginTop">
+
+            <Input placeholder="Enter Customer ID" value="{loginModel>/custId}"/>
+            <Input placeholder="Enter Name" value="{loginModel>/custName}"/>
+
+            <Button text="Login"
+                    press="onCustomerLogin"
+                    type="Emphasized"
+                    class="sapUiSmallMarginTop"/>
+
+        </VBox>
+
+        <!-- OWNER FORM -->
+        <VBox visible="{loginModel>/isOwner}" class="sapUiSmallMarginTop">
+
+            <Input placeholder="Admin Username" value="{loginModel>/username}"/>
+            <Input placeholder="Password" type="Password" value="{loginModel>/password}"/>
+
+            <Button text="Login"
+                    press="onOwnerLogin"
+                    type="Emphasized"
+                    class="sapUiSmallMarginTop"/>
+
+        </VBox>
+
+     </VBox>
+
+    </FlexBox>
+
+  </Page>
+</mvc:View>

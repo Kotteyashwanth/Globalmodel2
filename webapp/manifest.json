@@ -1,0 +1,112 @@
+{
+  "_version": "1.83.0",
+  "sap.app": {
+    "id": "project8",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}"
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "flexEnabled": true,
+
+    "dependencies": {
+      "minUI5Version": "1.146.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "project8.i18n.i18n"
+        }
+      },
+
+      "globalModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/data.json"
+      }
+    },
+
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "viewType": "XML",
+        "viewPath": "project8.view",
+        "async": true
+      },
+
+      "routes": [
+        {
+          "name": "login",
+          "pattern": "",
+          "target": "login"
+        },
+        {
+          "name": "customer",
+          "pattern": "customer",
+          "target": "customer"
+        },
+        {
+          "name": "owner",
+          "pattern": "owner",
+          "target": "owner"
+        },
+        {
+          "name": "edit",
+          "pattern": "edit",
+          "target": "edit"
+        }
+      ],
+
+      "targets": {
+        "login": {
+          "viewName": "View1"
+        },
+        "customer": {
+          "viewName": "CustomerView"
+        },
+        "owner": {
+          "viewName": "OwnerView"
+        },
+        "edit": {
+          "viewName": "EditView"
+        }
+      }
+    },
+
+    "rootView": {
+      "viewName": "project8.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    }
+  }
+}

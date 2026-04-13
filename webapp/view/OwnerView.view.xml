@@ -1,0 +1,19 @@
+<mvc:View
+  controllerName="project8.controller.OwnerView"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page title="Owner Dashboard">
+
+    <List items="{globalModel>/customers}">
+
+      <StandardListItem
+        title="{globalModel>name}"
+        description="{globalModel>id}"
+        type="Active"
+        press="onSelectCustomer"/>
+
+    </List>
+
+  </Page>
+</mvc:View>

@@ -1,0 +1,34 @@
+<mvc:View
+  controllerName="project8.controller.EditView"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page title="Edit Details">
+
+    <VBox class="sapUiSmallMargin">
+
+      <!-- ID -->
+      <Label text="Customer ID"/>
+      <Input value="{= ${globalModel>/selectedCustomer/id} || ${globalModel>/currentUser/id} }"/>
+
+      <!-- Name -->
+      <Label text="Customer Name"/>
+      <Input value="{= ${globalModel>/selectedCustomer/name} || ${globalModel>/currentUser/name} }"/>
+
+      <!-- Orders (Only for Owner) -->
+      <Label text="Orders" visible="{= !!${globalModel>/selectedCustomer} }"/>
+
+      <List items="{globalModel>/selectedCustomer/orders}"
+            visible="{= !!${globalModel>/selectedCustomer} }">
+
+        <StandardListItem
+          title="{globalModel>item}"
+          description="Qty: {globalModel>qty}"/>
+      </List>
+
+      <Button text="Save" press="onSave"/>
+
+    </VBox>
+
+  </Page>
+</mvc:View>

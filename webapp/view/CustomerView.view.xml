@@ -1,0 +1,17 @@
+<mvc:View
+  controllerName="project8.controller.CustomerView"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+
+  <Page title="Customer Dashboard">
+    <VBox>
+      <Text text="Welcome {globalModel>/currentUser/name}" />
+
+      <List items="{globalModel>/items}">
+        <StandardListItem title="{globalModel>name}" description="Price: {globalModel>price}" />
+      </List>
+
+      <Button text="Edit My Details" press="onEdit" />
+    </VBox>
+  </Page>
+</mvc:View>

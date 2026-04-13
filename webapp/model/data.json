@@ -1,0 +1,39 @@
+{
+  "items": [
+    { "id": "I01", "name": "Rice", "price": 50 },
+    { "id": "I02", "name": "Milk", "price": 30 },
+    { "id": "I03", "name": "Sugar", "price": 45 },
+    { "id": "I04", "name": "Wheat", "price": 40 },
+    { "id": "I05", "name": "Oil", "price": 120 },
+    { "id": "I06", "name": "Salt", "price": 20 },
+    { "id": "I07", "name": "Tea Powder", "price": 80 },
+    { "id": "I08", "name": "Coffee", "price": 150 },
+    { "id": "I09", "name": "Biscuits", "price": 25 },
+    { "id": "I10", "name": "Soap", "price": 35 }
+  ],
+
+  "customers": [
+    { "id": "C01", "name": "Ravi", "role": "customer", "orders": [{ "item": "Rice", "qty": 2 }] },
+    { "id": "C02", "name": "Aarav", "role": "customer", "orders": [{ "item": "Milk", "qty": 3 }] },
+    { "id": "C03", "name": "Sita", "role": "customer", "orders": [{ "item": "Sugar", "qty": 1 }] },
+    { "id": "C04", "name": "Rahul", "role": "customer", "orders": [{ "item": "Oil", "qty": 2 }] },
+    { "id": "C05", "name": "Priya", "role": "customer", "orders": [{ "item": "Tea Powder", "qty": 1 }] },
+    { "id": "C06", "name": "Kiran", "role": "customer", "orders": [{ "item": "Coffee", "qty": 2 }] },
+    { "id": "C07", "name": "Anjali", "role": "customer", "orders": [{ "item": "Biscuits", "qty": 5 }] },
+    { "id": "C08", "name": "Vikram", "role": "customer", "orders": [{ "item": "Soap", "qty": 3 }] },
+    { "id": "C09", "name": "Meena", "role": "customer", "orders": [{ "item": "Salt", "qty": 2 }] },
+    { "id": "C10", "name": "Arjun", "role": "customer", "orders": [{ "item": "Wheat", "qty": 4 }] },
+    { "id": "C11", "name": "Sneha", "role": "customer", "orders": [{ "item": "Rice", "qty": 1 }] },
+    { "id": "C12", "name": "Rohit", "role": "customer", "orders": [{ "item": "Milk", "qty": 2 }] },
+    { "id": "C13", "name": "Divya", "role": "customer", "orders": [{ "item": "Sugar", "qty": 3 }] },
+    { "id": "C14", "name": "Karthik", "role": "customer", "orders": [{ "item": "Oil", "qty": 1 }] },
+    { "id": "C15", "name": "Pooja", "role": "customer", "orders": [{ "item": "Tea Powder", "qty": 2 }] },
+    { "id": "C16", "name": "Manoj", "role": "customer", "orders": [{ "item": "Coffee", "qty": 1 }] },
+    { "id": "C17", "name": "Neha", "role": "customer", "orders": [{ "item": "Biscuits", "qty": 4 }] },
+    { "id": "C18", "name": "Ajay", "role": "customer", "orders": [{ "item": "Soap", "qty": 2 }] },
+    { "id": "C19", "name": "Lakshmi", "role": "customer", "orders": [{ "item": "Salt", "qty": 3 }] },
+    { "id": "C20", "name": "Varun", "role": "customer", "orders": [{ "item": "Wheat", "qty": 2 }] },
+
+    { "id": "O01", "name": "Owner", "role": "owner", "orders": [] }
+  ]
+}
